@@ -83,7 +83,7 @@ export default function PipGuide({
         aria-label="Open Pip learning guide"
       >
         <div className="pip-fab-avatar">
-          <img src="./images/pip-mascot.jpg" alt="Pip the owl" />
+          <img src="/images/pip-mascot.svg" alt="Pip the owl" />
         </div>
         <span className="pip-fab-label">Ask Pip</span>
       </button>
@@ -99,7 +99,7 @@ export default function PipGuide({
             <div className="pip-header">
               <div className="pip-header-info">
                 <div className="pip-fab-avatar" style={{ width: 46, height: 46 }}>
-                  <img src="./images/pip-mascot.jpg" alt="Pip" />
+                  <img src="/images/pip-mascot.svg" alt="Pip" />
                 </div>
                 <div>
                   <div style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: '1.15rem' }}>

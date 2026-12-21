@@ -16,7 +16,7 @@ export default function TopBar({
       <div className="topbar-inner">
         <button className="brand-btn" onClick={onGoHome} aria-label="Go to Wonder Trail home">
           <div className="brand-logo">
-            <img src="./images/pip-mascot.jpg" alt="Pip the owl mascot" />
+            <img src="/images/pip-mascot.svg" alt="Pip the owl mascot" />
           </div>
           <span className="brand-title">Wonder Trail</span>
         </button>

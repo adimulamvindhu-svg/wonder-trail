@@ -76,7 +76,7 @@ export default function WelcomeScreen({
 
         <div className="hero-mascot-wrap">
           <div className="hero-mascot-frame">
-            <img src="./images/pip-mascot.jpg" alt="Pip the friendly baby owl guide waving hello" />
+            <img src="/images/pip-mascot.svg" alt="Pip the friendly baby owl guide waving hello" />
           </div>
           <div className="hero-speech-bubble">
             “Hoo-ray! Ready to earn stars and learn something awesome?”

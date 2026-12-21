@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Pip the friendly baby owl mascot waving hello">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="100%" stop-color="#FFF3D1"/>
+    </radialGradient>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D99B5E"/>
+      <stop offset="65%" stop-color="#C37D3E"/>
+      <stop offset="100%" stop-color="#AA662D"/>
+    </linearGradient>
+    <linearGradient id="bellyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF4DA"/>
+      <stop offset="100%" stop-color="#F7DEAA"/>
+    </linearGradient>
+    <linearGradient id="wingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C88242"/>
+      <stop offset="100%" stop-color="#9A5926"/>
+    </linearGradient>
+    <linearGradient id="scarfGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2AD1C3"/>
+      <stop offset="100%" stop-color="#119C92"/>
+    </linearGradient>
+    <linearGradient id="lensGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DDF9F6"/>
+      <stop offset="55%" stop-color="#8DE2DC"/>
+      <stop offset="100%" stop-color="#4BC4BC"/>
+    </linearGradient>
+    <linearGradient id="beakGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFB933"/>
+      <stop offset="100%" stop-color="#EB7A1E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft warm storybook backdrop -->
+  <circle cx="160" cy="160" r="158" fill="url(#bgGlow)"/>
+  <circle cx="66" cy="72" r="10" fill="#FFE082" opacity="0.65"/>
+  <circle cx="256" cy="84" r="7" fill="#A8E8E2" opacity="0.75"/>
+  <circle cx="244" cy="240" r="9" fill="#FFD1B3" opacity="0.65"/>
+  <circle cx="62" cy="226" r="6" fill="#C9F0CE" opacity="0.75"/>
+
+  <!-- Tiny shadow underneath -->
+  <ellipse cx="160" cy="284" rx="68" ry="11" fill="#E8CFA0" opacity="0.55"/>
+
+  <!-- Cute orange feet -->
+  <g fill="#F48B29" stroke="#7A4216" stroke-width="4" stroke-linejoin="round">
+    <path d="M126 266 C118 272 114 282 124 282 C128 282 132 278 134 276 C134 281 138 284 143 282 C148 280 148 272 142 266 Z"/>
+    <path d="M178 266 C172 272 172 280 177 282 C182 284 186 281 186 276 C188 278 192 282 196 282 C206 282 202 272 194 266 Z"/>
+  </g>
+
+  <!-- Tail feathers peeking out -->
+  <path d="M196 244 Q228 242 232 256 Q220 264 198 258 Z" fill="#9E5E2A" stroke="#6E3B16" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Left wing waving cheerfully -->
+  <g>
+    <path d="M98 178 C66 156 42 132 48 110 C54 96 72 104 82 118 C72 102 82 88 94 98 C102 106 106 122 108 134 C112 124 120 124 122 138 C124 156 120 184 106 196 Z"
+          fill="url(#wingGrad)" stroke="#6E3B16" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M68 122 Q86 144 96 164" fill="none" stroke="#E0A86C" stroke-width="3.5" stroke-linecap="round" opacity="0.6"/>
+    <path d="M84 114 Q98 138 106 156" fill="none" stroke="#E0A86C" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  </g>
+
+  <!-- Cute owl body -->
+  <path d="M160 66 C112 66 84 108 84 176 C84 240 112 272 160 272 C208 272 236 240 236 176 C236 108 208 66 160 66 Z"
+        fill="url(#bodyGrad)" stroke="#6E3B16" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Fluffy ear tufts -->
+  <path d="M110 88 C98 70 96 58 108 60 C118 62 126 70 132 80" fill="#C98344" stroke="#6E3B16" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M210 88 C222 70 224 58 212 60 C202 62 194 70 188 80" fill="#C98344" stroke="#6E3B16" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Soft cream belly -->
+  <ellipse cx="160" cy="212" rx="54" ry="52" fill="url(#bellyGrad)" stroke="#E3BA78" stroke-width="2.5"/>
+  <!-- Belly feather scallops -->
+  <g fill="none" stroke="#DFB474" stroke-width="3.5" stroke-linecap="round">
+    <path d="M134 202 Q142 212 150 202"/>
+    <path d="M152 202 Q160 212 168 202"/>
+    <path d="M170 202 Q178 212 186 202"/>
+    <path d="M128 220 Q137 230 146 220"/>
+    <path d="M148 220 Q160 231 172 220"/>
+    <path d="M174 220 Q183 230 192 220"/>
+    <path d="M140 238 Q150 248 160 238"/>
+    <path d="M160 238 Q170 248 180 238"/>
+  </g>
+
+  <!-- Right tucked wing -->
+  <path d="M222 168 C246 178 250 222 228 242 C214 252 200 240 202 216 C204 196 212 178 222 168 Z"
+        fill="url(#wingGrad)" stroke="#6E3B16" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M224 192 Q232 212 220 228" fill="none" stroke="#E0A86C" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Heart-shaped owl face mask -->
+  <path d="M160 116 C140 94 100 100 100 134 C100 162 128 176 160 176 C192 176 220 162 220 134 C220 100 180 94 160 116 Z"
+        fill="#FFF5DF"/>
+
+  <!-- Rosy happy cheeks -->
+  <ellipse cx="118" cy="150" rx="11" ry="7" fill="#FF9E9E" opacity="0.58"/>
+  <ellipse cx="202" cy="150" rx="11" ry="7" fill="#FF9E9E" opacity="0.58"/>
+
+  <!-- Big sparkling eyes -->
+  <g>
+    <circle cx="132" cy="133" r="20" fill="#FFFFFF" stroke="#6E3B16" stroke-width="3.5"/>
+    <circle cx="134" cy="133" r="12" fill="#3A2618"/>
+    <circle cx="139" cy="127" r="4.8" fill="#FFFFFF"/>
+    <circle cx="129" cy="138" r="2.2" fill="#FFFFFF"/>
+
+    <circle cx="188" cy="133" r="20" fill="#FFFFFF" stroke="#6E3B16" stroke-width="3.5"/>
+    <circle cx="186" cy="133" r="12" fill="#3A2618"/>
+    <circle cx="191" cy="127" r="4.8" fill="#FFFFFF"/>
+    <circle cx="181" cy="138" r="2.2" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Friendly orange beak -->
+  <path d="M160 139 L149 152 Q160 163 171 152 Z"
+        fill="url(#beakGrad)" stroke="#7A4216" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M153 151 Q160 156 167 151" fill="none" stroke="#FFF0C4" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Bright teal explorer scarf -->
+  <g stroke="#0C6660" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Scarf tail fluttering to the right -->
+    <path d="M204 178 C224 172 246 174 252 184 C244 190 232 192 246 204 C228 206 212 198 200 190 Z"
+          fill="#1DB8AC"/>
+    <!-- Scarf collar -->
+    <path d="M98 172 C118 190 202 190 222 172 C226 184 218 198 194 202 C170 206 144 206 122 200 C102 194 94 182 98 172 Z"
+          fill="url(#scarfGrad)"/>
+    <!-- Cute scarf knot -->
+    <ellipse cx="194" cy="188" rx="12" ry="10" fill="#17A398"/>
+    <!-- Shine line -->
+    <path d="M116 183 Q158 197 180 189" fill="none" stroke="#8CF2EA" stroke-width="3" opacity="0.75"/>
+  </g>
+
+  <!-- Mint explorer goggles resting on Pip's forehead -->
+  <g>
+    <!-- Brown goggle strap -->
+    <path d="M98 106 Q160 76 222 106" fill="none" stroke="#6E3B16" stroke-width="11" stroke-linecap="round"/>
+    <path d="M150 92 L170 92" stroke="#5B3012" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- Left lens -->
+    <circle cx="132" cy="92" r="24" fill="#3CCAC0" stroke="#0C6660" stroke-width="4.5"/>
+    <circle cx="132" cy="92" r="17" fill="url(#lensGrad)" stroke="#0C6660" stroke-width="2.5"/>
+    <path d="M121 84 Q126 78 134 79" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.88"/>
+    <circle cx="141" cy="99" r="3" fill="#FFFFFF" opacity="0.75"/>
+
+    <!-- Right lens -->
+    <circle cx="188" cy="92" r="24" fill="#3CCAC0" stroke="#0C6660" stroke-width="4.5"/>
+    <circle cx="188" cy="92" r="17" fill="url(#lensGrad)" stroke="#0C6660" stroke-width="2.5"/>
+    <path d="M177 84 Q182 78 190 79" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.88"/>
+    <circle cx="197" cy="99" r="3" fill="#FFFFFF" opacity="0.75"/>
+  </g>
+
+  <!-- Playful twinkle stars -->
+  <g fill="#FFB800">
+    <path d="M250 116 L254 126 L264 130 L254 134 L250 144 L246 134 L236 130 L246 126 Z"/>
+    <path d="M56 176 L59 183 L66 186 L59 189 L56 196 L53 189 L46 186 L53 183 Z" fill="#FF7B3A"/>
+  </g>
+</svg>
